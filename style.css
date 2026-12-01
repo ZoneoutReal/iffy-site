@@ -11,6 +11,5 @@ h2 { font-size:1.35rem; margin:2rem 0 .5rem; }
 a { color:var(--accent); }
 .lead { font-size:1.2rem; color:var(--muted); }
 .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:1rem 1.25rem; margin:1rem 0; }
-.todo { background:#fff3c4; color:#4a3b00; padding:.05rem .35rem; border-radius:4px; font-weight:600; }
 footer { color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); margin-top:2rem; }
 ul { padding-left:1.25rem; }
